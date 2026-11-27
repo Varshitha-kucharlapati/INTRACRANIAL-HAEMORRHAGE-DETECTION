@@ -1,2 +1,2 @@
 # INTRACRANIAL-HAEMORRHAGE-DETECTION
-A deep learning-based medical imaging system that uses CNNs to detect intracranial haemorrhage from brain CT scans, supporting early detection and AI-assisted diagnosis.
+An AI-powered medical imaging project designed to detect intracranial haemorrhage (bleeding within the skull) from brain CT scan images using Convolutional Neural Networks (CNNs). The system applies image preprocessing, feature extraction, and deep learning classification to identify potential haemorrhage cases. This project aims to support early diagnosis, assist healthcare professionals, and improve medical image analysis through artificial intelligence.
